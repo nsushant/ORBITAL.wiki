@@ -6,7 +6,7 @@ AI or not to AI? The repo in its initial form does contain some LLM generated el
 
 ## Dogme 71 
 
-My the gods of code look favourably upon these principles. 
+May the gods of code look favourably upon these principles. 
 
 - All code (except for .hpp header files for external libs) shall reside in a single file. 
 - Comments shall be limited to one line, with the only exception being function explanations, where the limitation is 2 lines. 
